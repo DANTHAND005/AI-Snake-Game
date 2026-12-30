@@ -1,5 +1,10 @@
 # AI Snake — Deep Q-Learning
 **Daniel Than | Northern Kentucky University**
+
+A PyTorch agent that teaches itself to play Snake. In my undergraduate research I compared runs of 50, 200 and 250 training games, and the best score rose from 2 to 41 to 53. I presented the results at NKU Spring Celebration 2025, an event with 500+ attendees.
+
+The logs in this repository come from a later run, so their scores differ.
+
 ---
 
 ## Project Structure
